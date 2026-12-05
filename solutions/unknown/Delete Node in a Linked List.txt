@@ -1,0 +1,5 @@
+// Title: Delete Node in a Linked List
+            // Difficulty: Unknown
+            // Language: undefined
+            // Link: https://leetcode.com/problems/delete-node-in-a-linked-list/
+
