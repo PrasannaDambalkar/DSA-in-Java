@@ -3,23 +3,23 @@
             // Language: Java
             // Link: https://leetcode.com/problems/maximal-rectangle/
 
-                }
-                    prefixMat[i][j] = sum;
-                } else {
-                    prefixMat[i][j] = sum;
-                    sum++;
-                if (matrix[i][j] == '1') {
+        int ans = 0;
 
-            for (int i = 0; i < r; i++) {
+        for (int i = 0; i <= n; i++) {
 
-            int sum = 0;
+            while (!st.isEmpty() && (i == n || mat[i] < mat[st.peek()])) {
 
-        for (int j = 0; j < c; j++) {
+                int mid = st.pop();
 
+                int left = st.isEmpty() ? -1 : st.peek();
+                int right = i;
+
+                ans = Math.max(ans, (right - left - 1) * mat[mid]);
 
             }
 
+            st.push(i);
+
         }
 
-        for (int[] mat : prefixMat) {
-                    sum = 0;
+        return ans;
