@@ -4,19 +4,20 @@
             // Link: https://leetcode.com/problems/sum-of-subarray-ranges/
 
 
+                mid = s.pop();
+
                 left = s.isEmpty() ? -1 : s.peek();
                 right = i;
 
-                count = (long) (right - mid) * (mid - left);
+                maxi += (long) nums[mid] * (mid - left) * (right - mid);
 
-                mid = s.pop();
+            }
 
-            while (!s.isEmpty() && (i == n || nums[i] >= nums[s.peek()])) {
-
-        for (int i = 0; i <= n; i++) {
-
-        long maxi = 0;
+            s.push(i);
 
         }
 
-            st.push(i);
+        return maxi - mini;
+
+    }
+}
